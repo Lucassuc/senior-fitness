@@ -290,3 +290,27 @@ dialog::backdrop{background:rgba(6,11,36,.92)}
 
 /* keep the longer course name from breaking mid-word: 青年樂齡 / 運動教練培訓 */
 .vhero h1 .nb{display:inline-block}
+
+/* 2026-11-28 · 延期公告 (#notice) and 實習現場 (#field).
+   The notice is the one boxed thing in #facts: a quiet frame with a gold rule
+   on the left, so it reads as news without turning the page into an alert. */
+.notice{margin:0 0 28px; padding:18px 20px 16px; border:1px solid var(--rule-strong); border-left:3px solid var(--gold); border-radius:12px; background:var(--paper, #fff)}
+.notice__k{font-size:12.5px; letter-spacing:.14em; color:var(--ink-faint)}
+.notice__h{margin:4px 0 10px; font-family:var(--ff-display); font-size:1.3rem; font-weight:700; line-height:1.4; text-wrap:balance}
+.notice p{color:var(--ink-soft); font-size:15px; line-height:1.8}
+.notice p + p{margin-top:8px}
+.notice p strong{color:var(--ink); font-weight:700}
+.notice .notice__sig{margin-top:12px; font-size:13px; color:var(--ink-faint)}
+
+/* 實習示意照片 (#internShow): whole 4:3 frames, caption underneath, so no
+   head is ever cropped. .show keeps the viewer; .shots undoes the tile grid. */
+.show.shots{grid-template-columns:1fr 1fr; grid-auto-rows:auto; gap:16px 10px; margin-top:4px}
+.shots button{display:block; width:100%; padding:0; border:0; background:none; color:inherit; text-align:left; cursor:pointer}
+.shots img{display:block; width:100%; height:auto; aspect-ratio:4/3; object-fit:cover; border-radius:10px; background:var(--tint)}
+.shots span{display:grid; gap:1px; margin-top:8px}
+.shots em{font-style:normal; font-size:12px; letter-spacing:.1em; color:var(--ink-faint); line-height:1.5}
+.shots b{font-weight:700; font-size:14.5px; line-height:1.45; color:var(--ink)}
+.shots i{display:none}
+@media (hover:hover){ .shots button:hover img{opacity:.9} }
+.shots button:focus-visible{outline:2px solid var(--navy); outline-offset:3px; border-radius:10px}
+.shots__note{margin-top:12px; font-size:13px; line-height:1.7; color:var(--ink-faint)}

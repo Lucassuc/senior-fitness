@@ -524,7 +524,7 @@ one chrome, and the split between files is deliberate:
   合作洽詢 on 首頁. Do not use it for anything else.
 - **The first screen is sized to keep the button visible** at 375×667 and
   1280×620. If you add a line to `.vhero__text`, re-check both.
-- **Course prices** are the director's 2026-11-13 list (早鳥 3,900 → 11/30,
+- **Course prices** are the director's 2026-11-13 list (早鳥 3,900 → 11/30; from 12/1 renamed 預購價 3,900, no end date yet,
   原價 4,500, 舊生 3,300, 兩人同行各減 300, 家長 300, 獎助 2 位半價). They
   appear in four places: the hero `.quick`, `#prices`, the FAQ and the dock.
 - **The form gained two optional fields**, `plan` and `buddy`, posted to Make

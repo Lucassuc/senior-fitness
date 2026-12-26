@@ -314,3 +314,25 @@ dialog::backdrop{background:rgba(6,11,36,.92)}
 @media (hover:hover){ .shots button:hover img{opacity:.9} }
 .shots button:focus-visible{outline:2px solid var(--navy); outline-offset:3px; border-radius:10px}
 .shots__note{margin-top:12px; font-size:13px; line-height:1.7; color:var(--ink-faint)}
+
+/* 2026-12-26 · the internship photograph that leads 你會得到什麼 (#gain).
+   Full container width, nothing laid over it: the caption sits underneath so
+   no face or hand is covered. From 900px the three things you take home run as
+   one row below it (they were 2 + 1, which left an empty cell). */
+.lead{margin:0 0 36px}
+.lead picture{display:block}
+.lead img{width:100%; aspect-ratio:4/3; object-fit:cover; border-radius:var(--r); background:var(--rule)}
+.lead figcaption{display:grid; gap:2px; margin-top:14px}
+.lead__k{font-size:13px; letter-spacing:.1em; color:var(--ink-faint); font-variant-numeric:tabular-nums}
+.lead__t{font-family:var(--ff-display); font-weight:700; font-size:1.15rem; line-height:1.5; text-wrap:balance}
+.lead__a{justify-self:start; display:inline-flex; align-items:center; min-height:44px; font-size:15px; font-weight:500; text-decoration:underline; text-decoration-color:var(--rule-strong); text-underline-offset:5px}
+.lead__a:hover{text-decoration-color:currentColor}
+@media (min-width:900px){
+  .lead{margin-bottom:52px}
+  .lead img{aspect-ratio:16/9}
+  .lead figcaption{grid-template-columns:1fr auto; column-gap:32px; margin-top:16px}
+  .lead__k{grid-column:1 / -1}
+  .lead__t{font-size:1.35rem}
+  .lead__t,.lead__a{align-self:center}
+  .gain{grid-template-columns:repeat(3, minmax(0, 1fr)); column-gap:40px}
+}

@@ -179,6 +179,35 @@
 @media (min-width:1080px){
   .bar__links{display:flex}
 }
+/* 2026-12-27 · the English header fits. "Youth course" and "Partner" are wider
+   than 青年培訓 and 合作洽詢, and the letter-spacing above is set for Chinese, so
+   in English the gold button ran off the right edge of a phone (19px at 375 on
+   the home page). English drops that spacing; phones also get tighter pads. */
+html[lang="en"] .bar__links{letter-spacing:.01em}
+html[lang="en"] .seg{letter-spacing:0}
+html[lang="en"] .bar .vbtn{letter-spacing:.02em}
+@media (max-width:429px){
+  html[lang="en"] .bar .vwrap{gap:6px}
+  html[lang="en"] .seg{font-size:13px}
+  html[lang="en"] .seg a{padding:0 8px}
+  html[lang="en"] .bar .vbtn{padding:0 11px; font-size:14.5px}
+}
+/* the name beside the mark waits until there is room for it in English */
+@media (min-width:480px) and (max-width:539px){
+  html[lang="en"] .brand span{display:none}
+}
+/* 360px phones: 合作洽詢 needs these few pixels to stay inside the margin */
+@media (max-width:374px){
+  .bar .vwrap{gap:6px}
+}
+/* the narrowest phones, both languages: the bar uses a slimmer side margin */
+@media (max-width:359px){
+  .bar .vwrap,html[lang="en"] .bar .vwrap{gap:5px; padding-left:max(12px, env(safe-area-inset-left, 0px)); padding-right:max(12px, env(safe-area-inset-right, 0px))}
+  .seg a,html[lang="en"] .seg a{padding:0 6px}
+  html[lang="en"] .seg{font-size:12.5px}
+  .bar .vbtn{padding:0 10px; font-size:14px}
+  html[lang="en"] .bar .vbtn{padding:0 8px; font-size:14px}
+}
 /* short laptop windows: keep the whole first screen, button included */
 @media (min-width:900px) and (max-height:640px){
   .vhero .vwrap{padding-block:24px 28px}
